@@ -1,0 +1,88 @@
+{
+  "project": "08-reef-object-detection",
+  "title": "yolov5_wbf?",
+  "curated_title": "Coral Reef Object Detection with YOLOv5 and WBF",
+  "area": "Ecological imaging / object detection",
+  "author": "handudu",
+  "source_url": "https://www.kaggle.com/code/handudu/yolov5-wbf",
+  "kernel_id": 24646340,
+  "version_id": 87726774,
+  "version_date": "2022-02-13T13:45:06.493Z",
+  "notebook_medal": "BRONZE",
+  "votes_at_snapshot": 6,
+  "archived_file": "projects/08-reef-object-detection/notebook.ipynb",
+  "original_download_sha256": "ad8dc90717ad9e7b63f28b176860499193ebeaa7abb57a9fd480d9adbbfb379e",
+  "archived_sha256": "5944207a97c2be72b65f28fa076631f2356a2a6ab9545fbb8ac8d8fbdc6bbf3c",
+  "retrieved_date": "2026-10-24",
+  "upstream": {
+    "is_fork": true,
+    "kernel_id": 24646241,
+    "author": null,
+    "url": null
+  },
+  "data_sources": [
+    {
+      "name": "YOLOv5 font",
+      "url": "https://www.kaggle.com/datasets/awsaf49/yolov5-font",
+      "private": false
+    },
+    {
+      "name": "bbox lib ds",
+      "url": "https://www.kaggle.com/datasets/awsaf49/bbox-lib-ds",
+      "private": false
+    },
+    {
+      "name": "reef_baseline_fold12",
+      "url": "https://www.kaggle.com/datasets/steamedsheep/reef-baseline-fold12",
+      "private": false
+    },
+    {
+      "name": "[Private Datasource]",
+      "url": null,
+      "private": true
+    },
+    {
+      "name": "[Private Datasource]",
+      "url": null,
+      "private": true
+    },
+    {
+      "name": "yolov5s6",
+      "url": "https://www.kaggle.com/datasets/freshair1996/yolov5s6",
+      "private": false
+    },
+    {
+      "name": "[Private Datasource]",
+      "url": null,
+      "private": true
+    },
+    {
+      "name": "YOLOv5 lib ds",
+      "url": "https://www.kaggle.com/datasets/awsaf49/yolov5-lib-ds",
+      "private": false
+    },
+    {
+      "name": "[Private Datasource]",
+      "url": null,
+      "private": true
+    },
+    {
+      "name": "ensemble_boxes",
+      "url": "https://www.kaggle.com/datasets/ccvipchenbin/ensemble-boxes",
+      "private": false
+    }
+  ],
+  "license_status": "Unspecified in Kaggle metadata.",
+  "changes": [
+    "Notebook outputs, execution counts, execution metadata and widget state removed."
+  ],
+  "limitations": "Inference requires the original Great Barrier Reef competition API and model inputs, four of which are private.",
+  "original": {
+    "kaggle_version_id": 87726774,
+    "download_sha256": "ad8dc90717ad9e7b63f28b176860499193ebeaa7abb57a9fd480d9adbbfb379e",
+    "archived_sha256": "5944207a97c2be72b65f28fa076631f2356a2a6ab9545fbb8ac8d8fbdc6bbf3c",
+    "archive_base_commit": "a3bc52f16e600f914ce0c0165173fd267ab02620"
+  },
+  "translated_sha256": "5944207a97c2be72b65f28fa076631f2356a2a6ab9545fbb8ac8d8fbdc6bbf3c",
+  "provenance_file": "meta/projects/08-reef-object-detection/provenance.json"
+}

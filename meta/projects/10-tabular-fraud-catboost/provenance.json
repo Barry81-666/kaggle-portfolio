@@ -1,0 +1,44 @@
+{
+  "project": "10-tabular-fraud-catboost",
+  "title": "tianchi_finance",
+  "curated_title": "Tabular Fraud Classification with CatBoost",
+  "area": "Data science / tabular classification",
+  "author": "handudu",
+  "source_url": "https://www.kaggle.com/code/handudu/tianchi-finance",
+  "kernel_id": 34102124,
+  "version_id": 116279535,
+  "version_date": "2023-01-13T16:25:30.013Z",
+  "notebook_medal": "NONE",
+  "votes_at_snapshot": 3,
+  "archived_file": "projects/10-tabular-fraud-catboost/notebook.ipynb",
+  "original_download_sha256": "d7a64f5074c0a5f1e5e5ebb8c615c127ece753a066738ad4836489e5ef61df9c",
+  "archived_sha256": "cbfa2e36d519369031682ff3a6b44f28ab81db4fe7a0d4a1d09f6fa0a0f45451",
+  "retrieved_date": "2026-10-24",
+  "upstream": {
+    "is_fork": false,
+    "kernel_id": null,
+    "author": null,
+    "url": null
+  },
+  "data_sources": [
+    {
+      "name": "[Private Datasource]",
+      "url": null,
+      "private": true
+    }
+  ],
+  "license_status": "Unspecified in Kaggle metadata.",
+  "changes": [
+    "Notebook outputs, execution counts, execution metadata and widget state removed.",
+    "English translation of comments, Markdown and selected display text. String substitutions are listed in meta/translation-exceptions.json."
+  ],
+  "limitations": "The dataset is private. The encoder is fitted to the combined training and test tables, and validation AUC is calculated from hard class predictions.",
+  "original": {
+    "kaggle_version_id": 116279535,
+    "download_sha256": "d7a64f5074c0a5f1e5e5ebb8c615c127ece753a066738ad4836489e5ef61df9c",
+    "archived_sha256": "9141830ba3f57f474c2d9a9648708f7c061a6076a7f754521803b9d56b4ecf18",
+    "archive_base_commit": "a3bc52f16e600f914ce0c0165173fd267ab02620"
+  },
+  "translated_sha256": "cbfa2e36d519369031682ff3a6b44f28ab81db4fe7a0d4a1d09f6fa0a0f45451",
+  "provenance_file": "meta/projects/10-tabular-fraud-catboost/provenance.json"
+}

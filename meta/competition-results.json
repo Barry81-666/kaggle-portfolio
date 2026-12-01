@@ -1,0 +1,105 @@
+[
+  {
+    "title": "BYU - Locating Bacterial Flagellar Motors 2025",
+    "url": "https://www.kaggle.com/competitions/byu-locating-bacterial-flagellar-motors-2025",
+    "rank": 15,
+    "total_teams": 1136,
+    "medal": "SILVER",
+    "area": "Computational biology / 3D detection",
+    "snapshot_date": "2026-10-24",
+    "my_role": "Prepared slice-level training data and local validation, trained YOLO-family detectors, and built multi-model fusion with 3D non-maximum suppression."
+  },
+  {
+    "title": "Sartorius - Cell Instance Segmentation",
+    "url": "https://www.kaggle.com/competitions/sartorius-cell-instance-segmentation",
+    "rank": 26,
+    "total_teams": 1505,
+    "medal": "SILVER",
+    "area": "Biological imaging / cell instance segmentation",
+    "snapshot_date": "2026-10-24",
+    "my_role": "Trained MMDetection instance segmentation models and tuned class-specific score thresholds, minimum mask sizes and overlap removal."
+  },
+  {
+    "title": "UW-Madison GI Tract Image Segmentation",
+    "url": "https://www.kaggle.com/competitions/uw-madison-gi-tract-image-segmentation",
+    "rank": 29,
+    "total_teams": 1548,
+    "medal": "SILVER",
+    "area": "Medical imaging / gastrointestinal segmentation",
+    "snapshot_date": "2026-10-24",
+    "my_role": "Built slice-stacking preprocessing and case-grouped validation folds, trained segmentation models, and ensembled them with post-processing."
+  },
+  {
+    "title": "RSNA Screening Mammography Breast Cancer Detection",
+    "url": "https://www.kaggle.com/competitions/rsna-breast-cancer-detection",
+    "rank": 46,
+    "total_teams": 1687,
+    "medal": "SILVER",
+    "area": "Medical imaging / breast cancer detection",
+    "snapshot_date": "2026-10-24",
+    "my_role": "Built DICOM preprocessing and ROI cropping, trained image classifiers, and ensembled models with decision-threshold selection for the probabilistic F1 metric."
+  },
+  {
+    "title": "WSDM Cup - Multilingual Chatbot Arena",
+    "url": "https://www.kaggle.com/competitions/wsdm-cup-multilingual-chatbot-arena",
+    "rank": 27,
+    "total_teams": 950,
+    "medal": "SILVER",
+    "area": "Machine learning / multilingual preference prediction",
+    "snapshot_date": "2026-10-24"
+  },
+  {
+    "title": "Feedback Prize - Predicting Effective Arguments",
+    "url": "https://www.kaggle.com/competitions/feedback-prize-effectiveness",
+    "rank": 42,
+    "total_teams": 1557,
+    "medal": "SILVER",
+    "area": "Natural language processing / argument effectiveness",
+    "snapshot_date": "2026-10-24"
+  },
+  {
+    "title": "Feedback Prize - Evaluating Student Writing",
+    "url": "https://www.kaggle.com/competitions/feedback-prize-2021",
+    "rank": 87,
+    "total_teams": 2058,
+    "medal": "SILVER",
+    "area": "Natural language processing / argument span detection",
+    "snapshot_date": "2026-10-24"
+  },
+  {
+    "title": "CMI - Detect Behavior with Sensor Data",
+    "url": "https://www.kaggle.com/competitions/cmi-detect-behavior-with-sensor-data",
+    "rank": 160,
+    "total_teams": 2657,
+    "medal": "BRONZE",
+    "area": "Health data / sensor time series",
+    "snapshot_date": "2026-10-24"
+  },
+  {
+    "title": "Image Matching Challenge 2025",
+    "url": "https://www.kaggle.com/competitions/image-matching-challenge-2025",
+    "rank": 62,
+    "total_teams": 943,
+    "medal": "BRONZE",
+    "area": "Computer vision / 3D reconstruction",
+    "snapshot_date": "2026-10-24"
+  },
+  {
+    "title": "Eedi - Mining Misconceptions in Mathematics",
+    "url": "https://www.kaggle.com/competitions/eedi-mining-misconceptions-in-mathematics",
+    "rank": 118,
+    "total_teams": 1446,
+    "medal": "BRONZE",
+    "area": "Machine learning / semantic retrieval and ranking",
+    "snapshot_date": "2026-10-24"
+  },
+  {
+    "title": "PetFinder.my - Pawpularity Contest",
+    "url": "https://www.kaggle.com/competitions/petfinder-pawpularity-score",
+    "rank": 253,
+    "total_teams": 3537,
+    "medal": "BRONZE",
+    "area": "Computer vision / image regression",
+    "snapshot_date": "2026-10-24"
+  }
+]
