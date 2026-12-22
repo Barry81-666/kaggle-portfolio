@@ -20,7 +20,10 @@ sim=rows('simulation-summary.csv')
 lookup={(r['finding'],r['scenario'],r['method']):r for r in sim}
 paired={(r['finding'],r['scenario']):r for r in rows('simulation-paired-contrasts.csv')}
 run=json.loads((results/'simulation-run.json').read_text())
-assert run['completed_cells']==156 and run['attempted_replicates']==192000
+dgm=rows('simulation-dgm.csv')
+assert run['completed_cells']==len(dgm), (run['completed_cells'], len(dgm))
+assert run['attempted_replicates']==sum(int(r['attempted']) for r in dgm), \
+       (run['attempted_replicates'], sum(int(r['attempted']) for r in dgm))
 advice={
  'ACL':'Use the documented any-affirmed map for report-label work; reserve clinical validation for an independent reference.',
  'MCL':'Resolve mild/grade-1 inclusion before pooling; the original apparent disagreement largely disappears for this pair.',
