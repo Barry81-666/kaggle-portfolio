@@ -33,12 +33,18 @@ if (args == "--metadata") {
 }
 if (args == "--labels") {
   receipts <- list()
+  dest_abs <- normalizePath(dest, mustWork = TRUE)
   for (i in which(manifest$download_allowed & manifest$cohort_role == "primary_candidate")) {
     m <- manifest[i]
     if (!m$license %in% c("CC0: Public Domain")) stop("License requires a new review.")
+    if (grepl("(^|/)\\.\\.(/|$)", m$dataset) || grepl("(^|/)\\.\\.(/|$)", m$filename))
+      stop("Path traversal attempt in manifest: ", m$dataset, " / ", m$filename)
     dir <- file.path(dest, gsub("/", "__", m$dataset))
     dir.create(dir, showWarnings = FALSE)
     f <- file.path(dir, m$filename)
+    f_abs <- normalizePath(f, mustWork = FALSE)
+    if (!startsWith(f_abs, paste0(dest_abs, .Platform$file.sep)))
+      stop("Download target escapes data directory: ", f)
     u <- paste0("https://www.kaggle.com/api/v1/datasets/download/", m$dataset, "/",
                 URLencode(m$filename, reserved = TRUE), "?datasetVersionNumber=", m$version)
     get_file(u, f)
